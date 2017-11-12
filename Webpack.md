@@ -2,6 +2,8 @@
 
 1. What is a module loader?
 
+_Module Loader is a helper of Express framework, it can help to auto load modules and render routes and middleware by it self. We need modules while dealing with large projects, and to reuse work from others. Every programming language offers a way to partition code in reusable chunks. Some of them, such as C and Ruby, provide explicit mechanisms for this. JavaScript, on the other hand, leaves the modularization to the programmer, and the Asynchronous Module Definition (amd) api is one way to achieve this. So basically, Loaders are additional node modules that help ‘load’ or ‘import’ files of various types into browser acceptable formats like JS, Stylesheets and so on. Further loaders also allow importing such files into JS via “require” or “import” in ES6._
+
 2. What is webpack ?
 
 
