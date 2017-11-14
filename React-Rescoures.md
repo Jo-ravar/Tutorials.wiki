@@ -1,4 +1,4 @@
-### Good practices
+## Good practices
 * **Linting** :-- A good linting help your editor to catch anything which can cause problem. The linter er can probably use is `eslint with react and airbnb`.
 * **propTypes** :-- Always set a propType for your props before setting up new props.
 Ex:-- 
@@ -20,7 +20,7 @@ userIsLoaded: false,
 * Use of inline conditional statements helps to clean the code.
 * **Snippets** :-- Setup `react.js snippets` to avoid writing all the initialize code each time and create a bug free start.
 * Understand [working of react internally](http://www.mattgreer.org/articles/react-internals-part-one-basic-rendering/).  
-### UI Frameworks
+## UI Frameworks
 * MaterialUI
 * Bootstrap (React version)
 * Materialize
