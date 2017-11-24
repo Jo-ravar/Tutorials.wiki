@@ -26,6 +26,7 @@ userIsLoaded: false,
 * Materialize
 * Bulma
 * Semantic
+* [React Materialize](https://react-materialize.github.io/#/)
 
 ### Gatsby
 [Gatsby](https://www.gatsbyjs.org/) is a static website generator which can be used to generate and build very fast website on react.
