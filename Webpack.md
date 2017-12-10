@@ -27,7 +27,7 @@ _To read more, refer, http://vswebessentials.com/features/bundling_
 
 **6. What are various sources or documentation which we can refer to study webpack?**
 
-_Here is the documentation and tutorials for [Docs](https://webpack.github.io/docs/motivation.html) and [Complete 3.0](https://webpack.js.org/loaders/css-loader/)
+_Here is the documentation and tutorials for [Docs](https://webpack.github.io/docs/motivation.html) and [Complete 3.0](https://webpack.js.org/loaders/css-loader/)_
 
 
 **7. What are various keys or entities are required in webpack and what does they signify?**
