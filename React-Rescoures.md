@@ -45,3 +45,6 @@ Next.js is a minimalistic framework for server-rendered React applications.It is
 * Able to implement with Express or any other Node.js HTTP server
 * Customizable with your own Babel and Webpack configurations
 [Nextjs Tutorials](https://learnnextjs.com/basics/getting-started) ,  [Github](https://github.com/zeit/next.js/),  [Scotch tutorial](https://scotch.io/tutorials/react-universal-with-next-js-server-side-react)
+
+## CSS
+* [FONTS](https://www.cssfontstack.com/)
